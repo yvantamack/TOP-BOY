@@ -1,0 +1,6 @@
+{
+  "name": "TOP BOY — Yvan Raymond Ntamack",
+  "description": "Multilingual Gemini 4 Live executive voice ambassador and career monograph for Yvan Raymond Ntamack, Ingénieur d'Affaires.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
